@@ -1,0 +1,7 @@
+/vendor/
+/app/etc/env.php
+/var/*
+/generated/*
+/pub/static/*
+!/pub/static/.htaccess
+composer.phar
