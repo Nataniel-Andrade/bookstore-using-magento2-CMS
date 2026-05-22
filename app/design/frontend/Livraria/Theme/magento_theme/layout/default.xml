@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://w3.org" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <!-- 1. Customização do Header -->
+        <!-- Move a barra de pesquisa para o centro do cabeçalho -->
+        <move element="top.search" destination="header-wrapper" after="logo"/>
+        
+        <!-- Insere links personalizados do cabeçalho (ao lado da barra de buscas) -->
+        <referenceContainer name="header-wrapper">
+            <block class="Magento\Framework\View\Element\Template" name="custom.header.links" before="top.search" template="Magento_Theme::html/header_custom_links.phtml"/>
+        </referenceContainer>
+
+        <!-- 2. Customização do Footer -->
+        <!-- Remove os links genéricos padrão do Magento -->
+        <referenceBlock name="footer_links" remove="true"/>
+        <referenceBlock name="report.bugs" remove="true"/>
+
+        <!-- Cria o container principal do rodapé personalizado -->
+        <referenceContainer name="footer">
+            <block class="Magento\Framework\View\Element\Template" name="custom.footer.content" before="copyright" template="Magento_Theme::html/footer_content.phtml"/>
+        </referenceContainer>
+
+        <!-- Modifica o texto do Copyright padrão -->
+        <referenceBlock name="copyright">
+            <arguments>
+                <argument name="value" xsi:type="string" translate="true">© 2026 BookStore - Projecto de Programação Web Avançadada.</argument>
+            </arguments>
+        </referenceBlock>
+    </body>
+</page>
