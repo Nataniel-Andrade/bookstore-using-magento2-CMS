@@ -4,6 +4,11 @@
         <!-- 1. Customização do Header -->
         <!-- Move a barra de pesquisa para o centro do cabeçalho -->
         <move element="top.search" destination="header-wrapper" after="logo"/>
+
+        <referenceContainer name="header.panel">
+            <block class="Magento\Framework\View\Element\Template" name="custom.header.welcome" before="-" template="Magento_Theme::html/header.phtml"/>
+        </referenceContainer>
+
         
         <!-- Insere links personalizados do cabeçalho (ao lado da barra de buscas) -->
         <referenceContainer name="header-wrapper">

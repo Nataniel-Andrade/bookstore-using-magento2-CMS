@@ -1,0 +1,4 @@
+<theme xmlns:xsi="http://w3.org" xsi:noNamespaceSchemaLocation="urn:magento:framework:Config/etc/theme.xsd">
+    <title>Livraria Theme</title>
+    <parent>Magento/luma</parent>
+</theme>
